@@ -1,0 +1,14 @@
+.centerContainer {
+  display: flex;
+  justify-content: center;  /* centers horizontally */
+  align-items: center;       /* centers vertically */
+  height: 100%;              /* ensures full height if needed */
+  width: 100%;               /* ensures full width if needed */
+}
+
+.centeredDiv {
+  /* Style for the centered content */
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
